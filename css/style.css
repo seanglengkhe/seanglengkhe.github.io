@@ -462,3 +462,144 @@ main {
     scroll-behavior: auto !important;
   }
 }
+
+/* ---------- Resume ---------- */
+.page-header .btn {
+  margin-top: 0.5rem;
+}
+
+.resume {
+  padding-bottom: 5rem;
+}
+
+.resume-section {
+  padding: 2.5rem 0;
+  border-top: 1px solid var(--border);
+}
+
+.resume-section h2 {
+  margin-bottom: 1.5rem;
+}
+
+.timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 1.5rem;
+  border-left: 2px solid var(--border);
+}
+
+.timeline-item {
+  position: relative;
+  padding-bottom: 2rem;
+}
+
+.timeline-item:last-child {
+  padding-bottom: 0;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: calc(-1.5rem - 7px);
+  top: 0.4rem;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--bg);
+  border: 2px solid var(--accent);
+}
+
+.timeline-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+}
+
+.timeline-head h3 {
+  margin: 0;
+}
+
+.timeline-date {
+  color: var(--accent);
+  font-size: 0.9rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.timeline-org {
+  color: var(--muted);
+  margin: 0.25rem 0 0.75rem;
+}
+
+.timeline-item ul,
+.simple-list {
+  margin: 0;
+  padding-left: 1.2rem;
+  color: var(--muted);
+}
+
+.timeline-item ul li + li,
+.simple-list li + li {
+  margin-top: 0.4rem;
+}
+
+.simple-list strong {
+  color: var(--text);
+}
+
+.skill-groups {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 600px) {
+  .skill-groups {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  }
+}
+
+.skill-groups h3 {
+  font-size: 1rem;
+  color: var(--muted);
+  margin: 0;
+}
+
+/* ---------- Talks ---------- */
+.badge {
+  display: inline-block;
+  margin-right: 0.5rem;
+  padding: 0.1rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  font-size: 0.75rem;
+  font-weight: 600;
+  vertical-align: middle;
+}
+
+.talk-abstract {
+  color: var(--muted);
+  margin: 0 0 0.75rem;
+}
+
+.talk-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.talk-links a {
+  padding: 0.3rem 0.8rem;
+  border-radius: 8px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.talk-links a:hover {
+  border-color: var(--accent);
+}
