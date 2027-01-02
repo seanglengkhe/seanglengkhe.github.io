@@ -2,7 +2,7 @@
    Theme — change these values to restyle the whole site
    ========================================================== */
 :root {
-  --bg: #fbf7ee;        /* cream background */
+  --bg: #ffffff;        /* white background */
   --text: #1f1b16;      /* main text */
   --muted: #635a4e;     /* secondary text */
   --rule: #e3d9c6;      /* thin divider lines */
